@@ -40,7 +40,7 @@ Bearing with a ring to mount it in and a small cutout in that ring to route the 
 
 
 ## Entry 5: 5 hours 12.07.2026
-Added a plate to screw in the screws to fix the outer ring of the bearing to the moving robot arm. The non-moving ring, the inner one, can be screwed stright into the base, with holes already in place.
+Added a plate to screw in the screws to fix the outer ring of the bearing to the moving robot arm. The non-moving ring, the inner one, can be screwed straight into the base, with holes already in place.
 
 ![](./journal_imgs/3.png)
 
@@ -48,10 +48,17 @@ TODO: Fix holes getting bigger at the bottom, even though they should be the sam
 
 Modeled a "holding" mechanism to attach the J1 stepper motor to the outer shell of the arm. I made the connecting pillars 1cm thick to make sure they can handle the torque of the motor: ![](./journal_imgs/4.png)
 
-TODO: Either join all components making up the base together or find another way to attach them togehter.
+TODO: Either join all components making up the base together or find another way to attach them together.
 
 Added a cover to half of the base cylinder with 4 M4x7 screws (modular architecture for easy assembly and repairs or upgrades) to put the J2 shoulder pitch motor onto: ![](./journal_imgs/5.png)
 
 Additionally I decided to drop the camera-carrying requirement, because frankly I do not understand the complex Bearings and hub types needed to carry that amount of weight on a robtoic arm, which is why I am proceeding with a simpler design.
+
+Added the J2 shoulder pitch motor with some small supports and modeled the counterpart to the shaft and the actual 3D Aluminium tube arm structure, which will either be bought separately and welded on or manufactured as is in the 3D model. Also added an almost 90° cutout form the hollow cylinder to allow for proper range of motion of J2 and the attached arm: ![](./journal_imgs/6.png)
+
+Added the J3 Joint Stepper (Same model as J2) and made a little enclosure to hold it in place: ![](./journal_imgs/7.png)
+
+Added another arm extension to reach J4: ![](./journal_imgs/8.png)
+Placed J4 and added a mock sharpened tool attachment, added "safety" catchers to prevent arm from sliding off of motor.
 
 RUNNING TOTAL: 21 hours

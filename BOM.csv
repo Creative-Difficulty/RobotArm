@@ -1,0 +1,12 @@
+Item,Description,Justification,Purchase Link,Price Per Unit,Units,Units * Unit Price,Shipping + Customs duties,Total Price,Datasheet,Remarks
+"Stepper Motor for J1 joint, NEMA 17","Nema 17 Stepper Motor with High Precision Gearbox Gear Ratio 10:1 & Magnetic Encoder 1000PPR(4000CPR)
+",Needed to provide the base yaw capability to the robot arm,https://www.omc-stepperonline.com/nema-17-stepper-motor-with-high-precision-gearbox-gear-ratio-10-1-magnetic-encoder-1000ppr-4000cpr-17hs15-1684d-eg10-ar4,"€83.46
+",1,"€83.46
+",€25.22 Fedex Express IP HY (cheapest)  + €26.84 Estimated Taxes,"€ 135,52",URL is listed on product purchase page,
+Bearing for base yaw mechanism,"iglidur® slewing ring, PRT-03, aluminium body, sliding element made from POM",Bearing for base yaw capability,https://www.igus.eu/product/iglidur_PRT_03_AL_POM,€80.38,1,€80.38,€12 UPS Standard (cheapest),"€ 92,38",URL is listed on product purchase page,"Supporting a local-ish business, based in Cologne, Germany"
+,Nema 23 Stepper Motor L=55mm Gear Ratio 100:1 High Precision Planetary Gearbox,"Stepper motors for J2,J3,J4: All pitch joints of the arm",https://www.omc-stepperonline.com/de/nema-23-schrittmotore-l-56mm-getriebeuebersetzung-100-1-hohe-praezision-planetengetriebe-23hs22-2804s-hg100,"€83,57
+",3,"€ 250,71",DHL Express - €74.21 (cheapest) + Estimated Taxes: €80.26,"€ 405,19",URL is listed on product purchase page,"Only 2 in stock but 3 are needed, need to find alterntive supplier"
+,Various M4/M6/M6 screws,Screws needed to mount various parts of the robot arm together,n/a,n/a,n/a,"€ 10,00",n/a,"€ 10,00",n/a,"Buying from local screw dealer in Vienna, Austria"
+,JLCCNC Manufacturing,CNC Machining of the actual robot structure,n/a,n/a,n/a,n/a,Estimated Shipping: USD 255.12,manual quote,,"Structure is too irregularly shaped for automatic JLCCNC quote, I will work on splitting it up to make simpler for JLC to machine"
+,Total,,,,,,,"€ 643,09",,
+,Total (USD),,,,,,,"USD732,72",,
