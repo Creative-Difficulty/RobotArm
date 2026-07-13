@@ -27,4 +27,31 @@ I am currently trying to fit the NEMA 17 motor (pretty big in x,y,z dimensions) 
 ![](./journal_imgs/1.png)
 Started modeling the baseplate of the robot arm  (10mm thick aluminium btw) and modeled little supports on each corner to hold the J1 stepper motor in place. I still need to figure out whether I need to added tolarances to the supports so the motor can slide in cleanly, or if its aight like this. This took longer than expected, because I messed it up multiple times and had to reset/redo it.
 
+I also added a BOM with some more detailed fields to make it easier to track expenses for both me and the reviewers later.
+
 TODO: Figure out if J1 support tolerances are needed
+
+## Entry 4: 1 hour 12.07.2026
+
+Found a suitable bearing for the base yaw and imported it into Fusion. Its the "iglidur® slewing ring PRT-03", from a german company and for 80€ it's looking like very good value compared to much of the low quality bearings being sold at that price. It's a little overkill for my needs, but a 10x safety margin never hurt nobody.
+
+Bearing with a ring to mount it in and a small cutout in that ring to route the NEMA 17 J1 motor cables out:
+![](./journal_imgs/2.png)
+
+
+## Entry 5: 5 hours 12.07.2026
+Added a plate to screw in the screws to fix the outer ring of the bearing to the moving robot arm. The non-moving ring, the inner one, can be screwed stright into the base, with holes already in place.
+
+![](./journal_imgs/3.png)
+
+TODO: Fix holes getting bigger at the bottom, even though they should be the same width.
+
+Modeled a "holding" mechanism to attach the J1 stepper motor to the outer shell of the arm. I made the connecting pillars 1cm thick to make sure they can handle the torque of the motor: ![](./journal_imgs/4.png)
+
+TODO: Either join all components making up the base together or find another way to attach them togehter.
+
+Added a cover to half of the base cylinder with 4 M4x7 screws (modular architecture for easy assembly and repairs or upgrades) to put the J2 shoulder pitch motor onto: ![](./journal_imgs/5.png)
+
+Additionally I decided to drop the camera-carrying requirement, because frankly I do not understand the complex Bearings and hub types needed to carry that amount of weight on a robtoic arm, which is why I am proceeding with a simpler design.
+
+RUNNING TOTAL: 21 hours
